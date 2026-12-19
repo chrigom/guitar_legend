@@ -1,0 +1,652 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03BF8A70FE6B753CBE21CC94 /* ResultPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83832B07D913819F076B976E /* ResultPanel.swift */; };
+		0AF237C09BB69F4EFECD0427 /* DetailArtViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6572BD40865B7EB04A4F4A00 /* DetailArtViews.swift */; };
+		0CE2D8E55A495CD8E28C1795 /* ScoreMotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3E11D4259061256383E9B46 /* ScoreMotion.swift */; };
+		0E90380C9F8F60606B564A88 /* VenueMetal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 483DDAD140DE348DFD78DA15 /* VenueMetal.swift */; };
+		11A6877A5E72DFF35AD97849 /* LiveRoad.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1568B50A7F24135200CD6042 /* LiveRoad.swift */; };
+		1523F6AB93EB99E11AFAB3AC /* LibraryRooms.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DFDFF8B18648D01034C7056 /* LibraryRooms.swift */; };
+		1A04A336E8EAB252C6D6CA58 /* TrackShop.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D19E132A880997041925056 /* TrackShop.swift */; };
+		1A7DACBCB9CB585A381323A1 /* Challenges.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B8F77F54E9736E9FD790FC5 /* Challenges.swift */; };
+		1BF6EB2D8F235D532C2CA94A /* RoadArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49267B3AE5C142D5CF7B32F9 /* RoadArt.swift */; };
+		1E352CCFA4D7BA8170D621AD /* ScoreDrawing.swift in Sources */ = {isa = PBXBuildFile; fileRef = E13F8EC86AF46348AEF12926 /* ScoreDrawing.swift */; };
+		2169B0B10C2018939CFB7CCA /* AudioCursor.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDACA8565095DEE258BACB03 /* AudioCursor.swift */; };
+		231A82E777B12DC215F019FB /* Game.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95AB446ED20B7C4DECB6A91E /* Game.swift */; };
+		239EE89AE82309B6DA62FFAA /* LeadIn.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5D19C0AD4C4791F46151CFA /* LeadIn.swift */; };
+		23DEC0B15A9A84C1D40E1659 /* ImpactLight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 997A93A7437F3C93F61147C2 /* ImpactLight.swift */; };
+		24DE4AC97D993497A401F979 /* ChallengeList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E557D445CF35ECA62174C46 /* ChallengeList.swift */; };
+		2D68D4B3F4BA06BEC5EE1AC6 /* FretLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1BAAE3F7FF6D41D6375C8A6 /* FretLayout.swift */; };
+		3198EB4949ACE4EA90EA4F8D /* FretMesh.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8002ABD477423A2771B9B19D /* FretMesh.swift */; };
+		396908911AAD8545B73B7433 /* Artist.metal in Sources */ = {isa = PBXBuildFile; fileRef = B3AF3C9569D3205F5DB3A28B /* Artist.metal */; };
+		3A7E3FC4DB1CCECEAC53BA1F /* Resources.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFE51721180BA95F3EB31D49 /* Resources.swift */; };
+		3ED414610744FC31423A785F /* PhotoBooth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 349911354AF5E0E5ECD47C0D /* PhotoBooth.swift */; };
+		40252088CDD4A7899E85C16C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E830014A354B4108A89B5379 /* Assets.xcassets */; };
+		42D228DC43AD702D692D6233 /* SongLookup.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6583C272DDAC23D998713E /* SongLookup.swift */; };
+		4B9E4D0876091BFA2072A4F4 /* NowPlaying.swift in Sources */ = {isa = PBXBuildFile; fileRef = 519235C4CBD8C41C04363130 /* NowPlaying.swift */; };
+		4F432AA9FD3C853305DD9B4B /* ArtistMetal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68FC088822B282DA30DF96E6 /* ArtistMetal.swift */; };
+		51F3766860AD88E646186BEA /* GaugeMotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E23F88A648C967150C9DC0A /* GaugeMotion.swift */; };
+		537A51CC1226591FA52C0C7A /* Oracle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82AEB274FC17759A00440FED /* Oracle.swift */; };
+		54717C8A587D8D55F8868A7C /* Console.swift in Sources */ = {isa = PBXBuildFile; fileRef = 173215E8BB6F53627473C967 /* Console.swift */; };
+		55C7C751DCFDD1C7BD6A1AD7 /* LogoContours.swift in Sources */ = {isa = PBXBuildFile; fileRef = 594D5826DC577D3C37604F20 /* LogoContours.swift */; };
+		55E510B21D28FC57113B49AA /* LocalBest.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA94051EC595F17262ACB2CE /* LocalBest.swift */; };
+		579F96F4C70B28034A53DB02 /* FrameProfiler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A5D07E116C4F7E3F0F343F3 /* FrameProfiler.swift */; };
+		5972FC35212D9AB9275AF39A /* OracleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D81751908FF632445CCE1856 /* OracleView.swift */; };
+		5A9704B9F582C158F3C12121 /* Frets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8261F15E0C958998C14E65 /* Frets.swift */; };
+		5BF6C03312AA40BE486DCA0D /* Wardrobe.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD6B2A8CDBCD9AB6B14D8B0C /* Wardrobe.swift */; };
+		5DDCFAA85C40D8A41F43BEAC /* ScoreArchive.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D19EEAA7A69AE49E79F7203 /* ScoreArchive.swift */; };
+		5E43DF6F7AD7CC178DDA4459 /* Manual.swift in Sources */ = {isa = PBXBuildFile; fileRef = A56ACE1FEDF19BE16432C783 /* Manual.swift */; };
+		608F276A11D1DAF218F72594 /* RecordArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41D5F71FBA6846C33960CDF2 /* RecordArt.swift */; };
+		623582FE3BFCDEF22E67B0E8 /* AwardStage.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3D0204CCA0EC531BD043743 /* AwardStage.swift */; };
+		64D3C6541F5A52638A0077E6 /* Road.metal in Sources */ = {isa = PBXBuildFile; fileRef = 1BA046F52334F2EA4D0CBA54 /* Road.metal */; };
+		67E7CBAD581CC11F151750FD /* PlaybackClock.swift in Sources */ = {isa = PBXBuildFile; fileRef = F494DF796D2ECA7DD7B930F7 /* PlaybackClock.swift */; };
+		687B9ED52406D956608908F9 /* StageInk.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56CA64EE5CCC670A823CD31A /* StageInk.swift */; };
+		6A8AB256E4F36343D8444644 /* CareerStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = 473E5DEDEB8245234339FF85 /* CareerStats.swift */; };
+		6B44378D0D8400925F00F7E5 /* SamplePlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD4587DED3B62FC444CA0282 /* SamplePlayer.swift */; };
+		6F9EA1E81FEBEFC60C7CBD90 /* Backstage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C6EFE280D61269517D6202C /* Backstage.swift */; };
+		70FFB4310EF523C12C98C336 /* MaterialArchive.swift in Sources */ = {isa = PBXBuildFile; fileRef = A801CC46490F1F79DF20968C /* MaterialArchive.swift */; };
+		7516F8F73FA20F1032C4B404 /* ScoreRibbon.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2A9015EE1FE8A928E7C752F /* ScoreRibbon.swift */; };
+		78AEE65BA77934C26042180A /* Impact.metal in Sources */ = {isa = PBXBuildFile; fileRef = 0C8D918B010C42B152ABFA99 /* Impact.metal */; };
+		7B5A1847ACF9D1F0D896D138 /* GameplayCues.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9644FAF7F09158178A053396 /* GameplayCues.swift */; };
+		7D9CDD0833573763F43BAE4B /* Packs in Resources */ = {isa = PBXBuildFile; fileRef = 7FFC35CE3A194FC9A634219C /* Packs */; };
+		81393FF03ACC845B8D47F67E /* PlayDisplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2A63359B11CE4A48892C844 /* PlayDisplay.swift */; };
+		81A0E235C35329A7433065A7 /* ContactLight.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6177F0EC34463F6166EB60C /* ContactLight.swift */; };
+		83E11BF8A35A850FA63F62A9 /* EffectBank.swift in Sources */ = {isa = PBXBuildFile; fileRef = 711BDA44C6E84FC5C20E24F9 /* EffectBank.swift */; };
+		87E928EF65DDE94260FC4BD4 /* ConcertModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2BFC5F76EE3DA76E351F3E9 /* ConcertModel.swift */; };
+		8D3AD1DD7A433BD5E4887C1D /* Lessons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E559C9505BEFB1FDF16104D /* Lessons.swift */; };
+		8EE1DBE661A5B709931B6B89 /* MenuNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 696DEE164D03D5A43EA4B39B /* MenuNavigation.swift */; };
+		9376B4FA2B55DB546624A653 /* ScoreSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F845E9BEF37F3DE5565DEE2 /* ScoreSheet.swift */; };
+		94BB146FF711D7C361BC45AD /* DeviceLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26303CEC99B23D11962EF4C1 /* DeviceLayout.swift */; };
+		9710E8108EEDD618146B4E3A /* ConcertView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F2A1D5ACE454D86CC213754 /* ConcertView.swift */; };
+		978DB99064B528C3485235F9 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A651CA87A19794C56CD856DE /* AppIcon.icon */; };
+		9DAAE0C78B1B737899DB158B /* FretRaster.swift in Sources */ = {isa = PBXBuildFile; fileRef = C77441B0EE01891A2E77CFC0 /* FretRaster.swift */; };
+		A234154D8F66A5FD1CA8DD16 /* Dressing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A29A625EAFADAB44E3CB63E /* Dressing.swift */; };
+		A431B08022F0C13252ADD6F3 /* MusicService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01CC09F2F787619B5B96355A /* MusicService.swift */; };
+		A8D89E00422D5708BB61E39E /* FretSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = D12A09604873DEEB005625F8 /* FretSurface.swift */; };
+		ABED2C33EEC8B3C2A48CC382 /* SwipeLight.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABE861DD82ECAAEBDA4C330A /* SwipeLight.swift */; };
+		B4A1A82D5757F9A7B902BB88 /* Sound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 190DB645DC9BDE1A3C297709 /* Sound.swift */; };
+		BB67B9C2B7DE1FE6DDFDD16D /* Highway.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6842209AB1D58242E7919C37 /* Highway.swift */; };
+		BD3E49896B9B18160B2CEE49 /* MeterFace.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFF858B6696A99CD50B01922 /* MeterFace.swift */; };
+		BF19884C906DC7C3A343C034 /* RoadMetal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BAA465BA072A984D88475D8 /* RoadMetal.swift */; };
+		C012763E3B8A7420DA2FC909 /* Stage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 022D503E5F009D2C11031C0E /* Stage.swift */; };
+		C8C9880E5096336E15E64137 /* PlayerTransfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3286BC611D327C5067D84574 /* PlayerTransfer.swift */; };
+		CC7391E9E163A7B8C334AE9B /* Home.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F3CA63F525B84AC3B0D628 /* Home.swift */; };
+		CC8D4D43EFCE384C4D1F1BA3 /* Career.swift in Sources */ = {isa = PBXBuildFile; fileRef = 304A2274D0B707C75A033EBA /* Career.swift */; };
+		D144DB877C0089D1CD79FC18 /* Engine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6EDA8426A30079AE9D4047F /* Engine.swift */; };
+		D40872AA9D3A0DDA6C7FC258 /* Venue.metal in Sources */ = {isa = PBXBuildFile; fileRef = 1FFA5486243ADB5DFDA42F5F /* Venue.metal */; };
+		DA4277DD9CC60B7E3E9193F2 /* SongList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39D6A5DB9DA74A33F74A5199 /* SongList.swift */; };
+		DDAABC73079117875F386D20 /* Art in Resources */ = {isa = PBXBuildFile; fileRef = D9EE10FC36331D8F74152BF8 /* Art */; };
+		DDBC0A3F8D8B4D621A5EF787 /* ChallengeDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FC62014E6C32379F4EA4E57 /* ChallengeDetail.swift */; };
+		E46809098C45DE7D955D6BE6 /* SpriteAtlas.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6827DDCFFF64178077CF555 /* SpriteAtlas.swift */; };
+		E506AEC5929CE5DECCBCF79E /* TrackPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53858D660484B43BC3CA06BA /* TrackPlayer.swift */; };
+		E759DEBA72A6EFAFD405A12C /* Results.swift in Sources */ = {isa = PBXBuildFile; fileRef = B59245E34A7B908B2326F164 /* Results.swift */; };
+		EDE9774A87193E159A510771 /* GaugeArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ACDED69F9DEBB5E94B42CBD /* GaugeArt.swift */; };
+		F345875FAD8B46565C8B8E40 /* Direction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A63CA6666851529BBA4C7B0 /* Direction.swift */; };
+		F6566E5178D783E3FC8AFB0B /* WordmarkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFE34718D7731282E4D7E3A0 /* WordmarkView.swift */; };
+		FA4CAC90073A71C85B1B0B52 /* StageChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 731EA2E61339DF9560782635 /* StageChrome.swift */; };
+		FBB32123F45AABC44FE55C3A /* MotionArchive.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DBC74C50CB86DE48DB4EEA3 /* MotionArchive.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		01CC09F2F787619B5B96355A /* MusicService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicService.swift; sourceTree = "<group>"; };
+		022D503E5F009D2C11031C0E /* Stage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stage.swift; sourceTree = "<group>"; };
+		0B8261F15E0C958998C14E65 /* Frets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Frets.swift; sourceTree = "<group>"; };
+		0C8D918B010C42B152ABFA99 /* Impact.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Impact.metal; sourceTree = "<group>"; };
+		0D19E132A880997041925056 /* TrackShop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackShop.swift; sourceTree = "<group>"; };
+		0E557D445CF35ECA62174C46 /* ChallengeList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengeList.swift; sourceTree = "<group>"; };
+		1568B50A7F24135200CD6042 /* LiveRoad.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveRoad.swift; sourceTree = "<group>"; };
+		173215E8BB6F53627473C967 /* Console.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Console.swift; sourceTree = "<group>"; };
+		190DB645DC9BDE1A3C297709 /* Sound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sound.swift; sourceTree = "<group>"; };
+		1A29A625EAFADAB44E3CB63E /* Dressing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dressing.swift; sourceTree = "<group>"; };
+		1B8F77F54E9736E9FD790FC5 /* Challenges.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Challenges.swift; sourceTree = "<group>"; };
+		1BA046F52334F2EA4D0CBA54 /* Road.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Road.metal; sourceTree = "<group>"; };
+		1FFA5486243ADB5DFDA42F5F /* Venue.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Venue.metal; sourceTree = "<group>"; };
+		26303CEC99B23D11962EF4C1 /* DeviceLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceLayout.swift; sourceTree = "<group>"; };
+		2A5D07E116C4F7E3F0F343F3 /* FrameProfiler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrameProfiler.swift; sourceTree = "<group>"; };
+		304A2274D0B707C75A033EBA /* Career.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Career.swift; sourceTree = "<group>"; };
+		3286BC611D327C5067D84574 /* PlayerTransfer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerTransfer.swift; sourceTree = "<group>"; };
+		349911354AF5E0E5ECD47C0D /* PhotoBooth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoBooth.swift; sourceTree = "<group>"; };
+		39D6A5DB9DA74A33F74A5199 /* SongList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SongList.swift; sourceTree = "<group>"; };
+		3D19EEAA7A69AE49E79F7203 /* ScoreArchive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreArchive.swift; sourceTree = "<group>"; };
+		41D5F71FBA6846C33960CDF2 /* RecordArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordArt.swift; sourceTree = "<group>"; };
+		473E5DEDEB8245234339FF85 /* CareerStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CareerStats.swift; sourceTree = "<group>"; };
+		483DDAD140DE348DFD78DA15 /* VenueMetal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VenueMetal.swift; sourceTree = "<group>"; };
+		49267B3AE5C142D5CF7B32F9 /* RoadArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoadArt.swift; sourceTree = "<group>"; };
+		4ACDED69F9DEBB5E94B42CBD /* GaugeArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GaugeArt.swift; sourceTree = "<group>"; };
+		4BAA465BA072A984D88475D8 /* RoadMetal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoadMetal.swift; sourceTree = "<group>"; };
+		4FC62014E6C32379F4EA4E57 /* ChallengeDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengeDetail.swift; sourceTree = "<group>"; };
+		519235C4CBD8C41C04363130 /* NowPlaying.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlaying.swift; sourceTree = "<group>"; };
+		53858D660484B43BC3CA06BA /* TrackPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackPlayer.swift; sourceTree = "<group>"; };
+		56CA64EE5CCC670A823CD31A /* StageInk.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageInk.swift; sourceTree = "<group>"; };
+		594D5826DC577D3C37604F20 /* LogoContours.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogoContours.swift; sourceTree = "<group>"; };
+		5DBC74C50CB86DE48DB4EEA3 /* MotionArchive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionArchive.swift; sourceTree = "<group>"; };
+		6572BD40865B7EB04A4F4A00 /* DetailArtViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailArtViews.swift; sourceTree = "<group>"; };
+		6842209AB1D58242E7919C37 /* Highway.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Highway.swift; sourceTree = "<group>"; };
+		68FC088822B282DA30DF96E6 /* ArtistMetal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtistMetal.swift; sourceTree = "<group>"; };
+		696DEE164D03D5A43EA4B39B /* MenuNavigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuNavigation.swift; sourceTree = "<group>"; };
+		6DFDFF8B18648D01034C7056 /* LibraryRooms.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryRooms.swift; sourceTree = "<group>"; };
+		6E23F88A648C967150C9DC0A /* GaugeMotion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GaugeMotion.swift; sourceTree = "<group>"; };
+		6F2A1D5ACE454D86CC213754 /* ConcertView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcertView.swift; sourceTree = "<group>"; };
+		711BDA44C6E84FC5C20E24F9 /* EffectBank.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EffectBank.swift; sourceTree = "<group>"; };
+		731EA2E61339DF9560782635 /* StageChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageChrome.swift; sourceTree = "<group>"; };
+		7A63CA6666851529BBA4C7B0 /* Direction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Direction.swift; sourceTree = "<group>"; };
+		7C6EFE280D61269517D6202C /* Backstage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Backstage.swift; sourceTree = "<group>"; };
+		7FFC35CE3A194FC9A634219C /* Packs */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Packs; sourceTree = SOURCE_ROOT; };
+		8002ABD477423A2771B9B19D /* FretMesh.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FretMesh.swift; sourceTree = "<group>"; };
+		82AEB274FC17759A00440FED /* Oracle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Oracle.swift; sourceTree = "<group>"; };
+		83832B07D913819F076B976E /* ResultPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultPanel.swift; sourceTree = "<group>"; };
+		95AB446ED20B7C4DECB6A91E /* Game.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Game.swift; sourceTree = "<group>"; };
+		9644FAF7F09158178A053396 /* GameplayCues.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameplayCues.swift; sourceTree = "<group>"; };
+		997A93A7437F3C93F61147C2 /* ImpactLight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImpactLight.swift; sourceTree = "<group>"; };
+		9E559C9505BEFB1FDF16104D /* Lessons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lessons.swift; sourceTree = "<group>"; };
+		9F845E9BEF37F3DE5565DEE2 /* ScoreSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreSheet.swift; sourceTree = "<group>"; };
+		A2A9015EE1FE8A928E7C752F /* ScoreRibbon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreRibbon.swift; sourceTree = "<group>"; };
+		A56ACE1FEDF19BE16432C783 /* Manual.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Manual.swift; sourceTree = "<group>"; };
+		A651CA87A19794C56CD856DE /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		A6EDA8426A30079AE9D4047F /* Engine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Engine.swift; sourceTree = "<group>"; };
+		A801CC46490F1F79DF20968C /* MaterialArchive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaterialArchive.swift; sourceTree = "<group>"; };
+		ABE861DD82ECAAEBDA4C330A /* SwipeLight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeLight.swift; sourceTree = "<group>"; };
+		B3AF3C9569D3205F5DB3A28B /* Artist.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Artist.metal; sourceTree = "<group>"; };
+		B59245E34A7B908B2326F164 /* Results.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Results.swift; sourceTree = "<group>"; };
+		B6827DDCFFF64178077CF555 /* SpriteAtlas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpriteAtlas.swift; sourceTree = "<group>"; };
+		BA94051EC595F17262ACB2CE /* LocalBest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalBest.swift; sourceTree = "<group>"; };
+		C1B016BFDCAC002D84E2663F /* GuitarLegend.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GuitarLegend.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C2A63359B11CE4A48892C844 /* PlayDisplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayDisplay.swift; sourceTree = "<group>"; };
+		C77441B0EE01891A2E77CFC0 /* FretRaster.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FretRaster.swift; sourceTree = "<group>"; };
+		CD6B2A8CDBCD9AB6B14D8B0C /* Wardrobe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Wardrobe.swift; sourceTree = "<group>"; };
+		CFE34718D7731282E4D7E3A0 /* WordmarkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordmarkView.swift; sourceTree = "<group>"; };
+		D12A09604873DEEB005625F8 /* FretSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FretSurface.swift; sourceTree = "<group>"; };
+		D3D0204CCA0EC531BD043743 /* AwardStage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AwardStage.swift; sourceTree = "<group>"; };
+		D5D19C0AD4C4791F46151CFA /* LeadIn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeadIn.swift; sourceTree = "<group>"; };
+		D81751908FF632445CCE1856 /* OracleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OracleView.swift; sourceTree = "<group>"; };
+		D9EE10FC36331D8F74152BF8 /* Art */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Art; sourceTree = SOURCE_ROOT; };
+		DD4587DED3B62FC444CA0282 /* SamplePlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SamplePlayer.swift; sourceTree = "<group>"; };
+		E13F8EC86AF46348AEF12926 /* ScoreDrawing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreDrawing.swift; sourceTree = "<group>"; };
+		E7F3CA63F525B84AC3B0D628 /* Home.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Home.swift; sourceTree = "<group>"; };
+		E830014A354B4108A89B5379 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EDACA8565095DEE258BACB03 /* AudioCursor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioCursor.swift; sourceTree = "<group>"; };
+		F1BAAE3F7FF6D41D6375C8A6 /* FretLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FretLayout.swift; sourceTree = "<group>"; };
+		F2BFC5F76EE3DA76E351F3E9 /* ConcertModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConcertModel.swift; sourceTree = "<group>"; };
+		F3E11D4259061256383E9B46 /* ScoreMotion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreMotion.swift; sourceTree = "<group>"; };
+		F494DF796D2ECA7DD7B930F7 /* PlaybackClock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackClock.swift; sourceTree = "<group>"; };
+		F6177F0EC34463F6166EB60C /* ContactLight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactLight.swift; sourceTree = "<group>"; };
+		FA6583C272DDAC23D998713E /* SongLookup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SongLookup.swift; sourceTree = "<group>"; };
+		FFE51721180BA95F3EB31D49 /* Resources.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Resources.swift; sourceTree = "<group>"; };
+		FFF858B6696A99CD50B01922 /* MeterFace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeterFace.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		5F723455E5C1FC9202A5497F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C1B016BFDCAC002D84E2663F /* GuitarLegend.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		62F7023902B603B13F66861F /* Source */ = {
+			isa = PBXGroup;
+			children = (
+				A651CA87A19794C56CD856DE /* AppIcon.icon */,
+				68FC088822B282DA30DF96E6 /* ArtistMetal.swift */,
+				E830014A354B4108A89B5379 /* Assets.xcassets */,
+				EDACA8565095DEE258BACB03 /* AudioCursor.swift */,
+				D3D0204CCA0EC531BD043743 /* AwardStage.swift */,
+				7C6EFE280D61269517D6202C /* Backstage.swift */,
+				304A2274D0B707C75A033EBA /* Career.swift */,
+				473E5DEDEB8245234339FF85 /* CareerStats.swift */,
+				4FC62014E6C32379F4EA4E57 /* ChallengeDetail.swift */,
+				0E557D445CF35ECA62174C46 /* ChallengeList.swift */,
+				1B8F77F54E9736E9FD790FC5 /* Challenges.swift */,
+				F2BFC5F76EE3DA76E351F3E9 /* ConcertModel.swift */,
+				6F2A1D5ACE454D86CC213754 /* ConcertView.swift */,
+				173215E8BB6F53627473C967 /* Console.swift */,
+				F6177F0EC34463F6166EB60C /* ContactLight.swift */,
+				6572BD40865B7EB04A4F4A00 /* DetailArtViews.swift */,
+				26303CEC99B23D11962EF4C1 /* DeviceLayout.swift */,
+				7A63CA6666851529BBA4C7B0 /* Direction.swift */,
+				1A29A625EAFADAB44E3CB63E /* Dressing.swift */,
+				711BDA44C6E84FC5C20E24F9 /* EffectBank.swift */,
+				A6EDA8426A30079AE9D4047F /* Engine.swift */,
+				2A5D07E116C4F7E3F0F343F3 /* FrameProfiler.swift */,
+				F1BAAE3F7FF6D41D6375C8A6 /* FretLayout.swift */,
+				8002ABD477423A2771B9B19D /* FretMesh.swift */,
+				C77441B0EE01891A2E77CFC0 /* FretRaster.swift */,
+				0B8261F15E0C958998C14E65 /* Frets.swift */,
+				D12A09604873DEEB005625F8 /* FretSurface.swift */,
+				95AB446ED20B7C4DECB6A91E /* Game.swift */,
+				9644FAF7F09158178A053396 /* GameplayCues.swift */,
+				4ACDED69F9DEBB5E94B42CBD /* GaugeArt.swift */,
+				6E23F88A648C967150C9DC0A /* GaugeMotion.swift */,
+				6842209AB1D58242E7919C37 /* Highway.swift */,
+				E7F3CA63F525B84AC3B0D628 /* Home.swift */,
+				997A93A7437F3C93F61147C2 /* ImpactLight.swift */,
+				D5D19C0AD4C4791F46151CFA /* LeadIn.swift */,
+				9E559C9505BEFB1FDF16104D /* Lessons.swift */,
+				6DFDFF8B18648D01034C7056 /* LibraryRooms.swift */,
+				1568B50A7F24135200CD6042 /* LiveRoad.swift */,
+				BA94051EC595F17262ACB2CE /* LocalBest.swift */,
+				594D5826DC577D3C37604F20 /* LogoContours.swift */,
+				A56ACE1FEDF19BE16432C783 /* Manual.swift */,
+				A801CC46490F1F79DF20968C /* MaterialArchive.swift */,
+				696DEE164D03D5A43EA4B39B /* MenuNavigation.swift */,
+				FFF858B6696A99CD50B01922 /* MeterFace.swift */,
+				5DBC74C50CB86DE48DB4EEA3 /* MotionArchive.swift */,
+				01CC09F2F787619B5B96355A /* MusicService.swift */,
+				519235C4CBD8C41C04363130 /* NowPlaying.swift */,
+				82AEB274FC17759A00440FED /* Oracle.swift */,
+				D81751908FF632445CCE1856 /* OracleView.swift */,
+				349911354AF5E0E5ECD47C0D /* PhotoBooth.swift */,
+				F494DF796D2ECA7DD7B930F7 /* PlaybackClock.swift */,
+				C2A63359B11CE4A48892C844 /* PlayDisplay.swift */,
+				3286BC611D327C5067D84574 /* PlayerTransfer.swift */,
+				41D5F71FBA6846C33960CDF2 /* RecordArt.swift */,
+				FFE51721180BA95F3EB31D49 /* Resources.swift */,
+				83832B07D913819F076B976E /* ResultPanel.swift */,
+				B59245E34A7B908B2326F164 /* Results.swift */,
+				49267B3AE5C142D5CF7B32F9 /* RoadArt.swift */,
+				4BAA465BA072A984D88475D8 /* RoadMetal.swift */,
+				DD4587DED3B62FC444CA0282 /* SamplePlayer.swift */,
+				3D19EEAA7A69AE49E79F7203 /* ScoreArchive.swift */,
+				E13F8EC86AF46348AEF12926 /* ScoreDrawing.swift */,
+				F3E11D4259061256383E9B46 /* ScoreMotion.swift */,
+				A2A9015EE1FE8A928E7C752F /* ScoreRibbon.swift */,
+				9F845E9BEF37F3DE5565DEE2 /* ScoreSheet.swift */,
+				39D6A5DB9DA74A33F74A5199 /* SongList.swift */,
+				FA6583C272DDAC23D998713E /* SongLookup.swift */,
+				190DB645DC9BDE1A3C297709 /* Sound.swift */,
+				B6827DDCFFF64178077CF555 /* SpriteAtlas.swift */,
+				022D503E5F009D2C11031C0E /* Stage.swift */,
+				731EA2E61339DF9560782635 /* StageChrome.swift */,
+				56CA64EE5CCC670A823CD31A /* StageInk.swift */,
+				ABE861DD82ECAAEBDA4C330A /* SwipeLight.swift */,
+				53858D660484B43BC3CA06BA /* TrackPlayer.swift */,
+				0D19E132A880997041925056 /* TrackShop.swift */,
+				483DDAD140DE348DFD78DA15 /* VenueMetal.swift */,
+				CD6B2A8CDBCD9AB6B14D8B0C /* Wardrobe.swift */,
+				CFE34718D7731282E4D7E3A0 /* WordmarkView.swift */,
+				C4F7929186D82E788B85C733 /* Shaders */,
+			);
+			path = Source;
+			sourceTree = "<group>";
+		};
+		C4F7929186D82E788B85C733 /* Shaders */ = {
+			isa = PBXGroup;
+			children = (
+				B3AF3C9569D3205F5DB3A28B /* Artist.metal */,
+				0C8D918B010C42B152ABFA99 /* Impact.metal */,
+				1BA046F52334F2EA4D0CBA54 /* Road.metal */,
+				1FFA5486243ADB5DFDA42F5F /* Venue.metal */,
+			);
+			path = Shaders;
+			sourceTree = "<group>";
+		};
+		CE3294F2BE1A3CDD932AAAC9 = {
+			isa = PBXGroup;
+			children = (
+				D9EE10FC36331D8F74152BF8 /* Art */,
+				7FFC35CE3A194FC9A634219C /* Packs */,
+				62F7023902B603B13F66861F /* Source */,
+				5F723455E5C1FC9202A5497F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		957C28D405B0F87AF7F6DD74 /* GuitarLegend */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E213643D35E7360E83B5A216 /* Build configuration list for PBXNativeTarget "GuitarLegend" */;
+			buildPhases = (
+				9F72F63DA01A184C45BAC062 /* Sources */,
+				30BD35AD969FB1F71E946D03 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GuitarLegend;
+			packageProductDependencies = (
+			);
+			productName = GuitarLegend;
+			productReference = C1B016BFDCAC002D84E2663F /* GuitarLegend.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8F84C570A9FF4D900345D1EB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 81AF9C5222E1FA360291B022 /* Build configuration list for PBXProject "GuitarLegend" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CE3294F2BE1A3CDD932AAAC9;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5F723455E5C1FC9202A5497F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				957C28D405B0F87AF7F6DD74 /* GuitarLegend */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		30BD35AD969FB1F71E946D03 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				978DB99064B528C3485235F9 /* AppIcon.icon in Resources */,
+				DDAABC73079117875F386D20 /* Art in Resources */,
+				40252088CDD4A7899E85C16C /* Assets.xcassets in Resources */,
+				7D9CDD0833573763F43BAE4B /* Packs in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9F72F63DA01A184C45BAC062 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				396908911AAD8545B73B7433 /* Artist.metal in Sources */,
+				4F432AA9FD3C853305DD9B4B /* ArtistMetal.swift in Sources */,
+				2169B0B10C2018939CFB7CCA /* AudioCursor.swift in Sources */,
+				623582FE3BFCDEF22E67B0E8 /* AwardStage.swift in Sources */,
+				6F9EA1E81FEBEFC60C7CBD90 /* Backstage.swift in Sources */,
+				CC8D4D43EFCE384C4D1F1BA3 /* Career.swift in Sources */,
+				6A8AB256E4F36343D8444644 /* CareerStats.swift in Sources */,
+				DDBC0A3F8D8B4D621A5EF787 /* ChallengeDetail.swift in Sources */,
+				24DE4AC97D993497A401F979 /* ChallengeList.swift in Sources */,
+				1A7DACBCB9CB585A381323A1 /* Challenges.swift in Sources */,
+				87E928EF65DDE94260FC4BD4 /* ConcertModel.swift in Sources */,
+				9710E8108EEDD618146B4E3A /* ConcertView.swift in Sources */,
+				54717C8A587D8D55F8868A7C /* Console.swift in Sources */,
+				81A0E235C35329A7433065A7 /* ContactLight.swift in Sources */,
+				0AF237C09BB69F4EFECD0427 /* DetailArtViews.swift in Sources */,
+				94BB146FF711D7C361BC45AD /* DeviceLayout.swift in Sources */,
+				F345875FAD8B46565C8B8E40 /* Direction.swift in Sources */,
+				A234154D8F66A5FD1CA8DD16 /* Dressing.swift in Sources */,
+				83E11BF8A35A850FA63F62A9 /* EffectBank.swift in Sources */,
+				D144DB877C0089D1CD79FC18 /* Engine.swift in Sources */,
+				579F96F4C70B28034A53DB02 /* FrameProfiler.swift in Sources */,
+				2D68D4B3F4BA06BEC5EE1AC6 /* FretLayout.swift in Sources */,
+				3198EB4949ACE4EA90EA4F8D /* FretMesh.swift in Sources */,
+				9DAAE0C78B1B737899DB158B /* FretRaster.swift in Sources */,
+				A8D89E00422D5708BB61E39E /* FretSurface.swift in Sources */,
+				5A9704B9F582C158F3C12121 /* Frets.swift in Sources */,
+				231A82E777B12DC215F019FB /* Game.swift in Sources */,
+				7B5A1847ACF9D1F0D896D138 /* GameplayCues.swift in Sources */,
+				EDE9774A87193E159A510771 /* GaugeArt.swift in Sources */,
+				51F3766860AD88E646186BEA /* GaugeMotion.swift in Sources */,
+				BB67B9C2B7DE1FE6DDFDD16D /* Highway.swift in Sources */,
+				CC7391E9E163A7B8C334AE9B /* Home.swift in Sources */,
+				78AEE65BA77934C26042180A /* Impact.metal in Sources */,
+				23DEC0B15A9A84C1D40E1659 /* ImpactLight.swift in Sources */,
+				239EE89AE82309B6DA62FFAA /* LeadIn.swift in Sources */,
+				8D3AD1DD7A433BD5E4887C1D /* Lessons.swift in Sources */,
+				1523F6AB93EB99E11AFAB3AC /* LibraryRooms.swift in Sources */,
+				11A6877A5E72DFF35AD97849 /* LiveRoad.swift in Sources */,
+				55E510B21D28FC57113B49AA /* LocalBest.swift in Sources */,
+				55C7C751DCFDD1C7BD6A1AD7 /* LogoContours.swift in Sources */,
+				5E43DF6F7AD7CC178DDA4459 /* Manual.swift in Sources */,
+				70FFB4310EF523C12C98C336 /* MaterialArchive.swift in Sources */,
+				8EE1DBE661A5B709931B6B89 /* MenuNavigation.swift in Sources */,
+				BD3E49896B9B18160B2CEE49 /* MeterFace.swift in Sources */,
+				FBB32123F45AABC44FE55C3A /* MotionArchive.swift in Sources */,
+				A431B08022F0C13252ADD6F3 /* MusicService.swift in Sources */,
+				4B9E4D0876091BFA2072A4F4 /* NowPlaying.swift in Sources */,
+				537A51CC1226591FA52C0C7A /* Oracle.swift in Sources */,
+				5972FC35212D9AB9275AF39A /* OracleView.swift in Sources */,
+				3ED414610744FC31423A785F /* PhotoBooth.swift in Sources */,
+				81393FF03ACC845B8D47F67E /* PlayDisplay.swift in Sources */,
+				67E7CBAD581CC11F151750FD /* PlaybackClock.swift in Sources */,
+				C8C9880E5096336E15E64137 /* PlayerTransfer.swift in Sources */,
+				608F276A11D1DAF218F72594 /* RecordArt.swift in Sources */,
+				3A7E3FC4DB1CCECEAC53BA1F /* Resources.swift in Sources */,
+				03BF8A70FE6B753CBE21CC94 /* ResultPanel.swift in Sources */,
+				E759DEBA72A6EFAFD405A12C /* Results.swift in Sources */,
+				64D3C6541F5A52638A0077E6 /* Road.metal in Sources */,
+				1BF6EB2D8F235D532C2CA94A /* RoadArt.swift in Sources */,
+				BF19884C906DC7C3A343C034 /* RoadMetal.swift in Sources */,
+				6B44378D0D8400925F00F7E5 /* SamplePlayer.swift in Sources */,
+				5DDCFAA85C40D8A41F43BEAC /* ScoreArchive.swift in Sources */,
+				1E352CCFA4D7BA8170D621AD /* ScoreDrawing.swift in Sources */,
+				0CE2D8E55A495CD8E28C1795 /* ScoreMotion.swift in Sources */,
+				7516F8F73FA20F1032C4B404 /* ScoreRibbon.swift in Sources */,
+				9376B4FA2B55DB546624A653 /* ScoreSheet.swift in Sources */,
+				DA4277DD9CC60B7E3E9193F2 /* SongList.swift in Sources */,
+				42D228DC43AD702D692D6233 /* SongLookup.swift in Sources */,
+				B4A1A82D5757F9A7B902BB88 /* Sound.swift in Sources */,
+				E46809098C45DE7D955D6BE6 /* SpriteAtlas.swift in Sources */,
+				C012763E3B8A7420DA2FC909 /* Stage.swift in Sources */,
+				FA4CAC90073A71C85B1B0B52 /* StageChrome.swift in Sources */,
+				687B9ED52406D956608908F9 /* StageInk.swift in Sources */,
+				ABED2C33EEC8B3C2A48CC382 /* SwipeLight.swift in Sources */,
+				E506AEC5929CE5DECCBCF79E /* TrackPlayer.swift in Sources */,
+				1A04A336E8EAB252C6D6CA58 /* TrackShop.swift in Sources */,
+				D40872AA9D3A0DDA6C7FC258 /* Venue.metal in Sources */,
+				0E90380C9F8F60606B564A88 /* VenueMetal.swift in Sources */,
+				5BF6C03312AA40BE486DCA0D /* Wardrobe.swift in Sources */,
+				F6566E5178D783E3FC8AFB0B /* WordmarkView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0D344B9DDAC2A1741FBED2EC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = iOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		54D1AEE114F254BEAAC5BE36 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 21;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Guitar Legend";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 3.0.0010;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = local.mak.GuitarLegend;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		809943096DF8CFABB2F550A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 21;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Guitar Legend";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 3.0.0010;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = local.mak.GuitarLegend;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		F958468861F2A57C36DFD2A8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEPLOYMENT_POSTPROCESSING = YES;
+				INFOPLIST_FILE = iOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				STRIP_INSTALLED_PRODUCT = YES;
+				STRIP_STYLE = all;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		81AF9C5222E1FA360291B022 /* Build configuration list for PBXProject "GuitarLegend" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				54D1AEE114F254BEAAC5BE36 /* Debug */,
+				809943096DF8CFABB2F550A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E213643D35E7360E83B5A216 /* Build configuration list for PBXNativeTarget "GuitarLegend" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0D344B9DDAC2A1741FBED2EC /* Debug */,
+				F958468861F2A57C36DFD2A8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8F84C570A9FF4D900345D1EB /* Project object */;
+}

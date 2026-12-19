@@ -1,0 +1,43 @@
+name: GuitarLegend
+options:
+  deploymentTarget:
+    iOS: "18.0"
+settings:
+  SWIFT_VERSION: "6.0"
+  SWIFT_STRICT_CONCURRENCY: complete
+  GENERATE_INFOPLIST_FILE: YES
+  PRODUCT_BUNDLE_IDENTIFIER: local.mak.GuitarLegend
+  INFOPLIST_KEY_CFBundleDisplayName: Guitar Legend
+  INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+  INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+  MARKETING_VERSION: "3.0.0010"
+  CURRENT_PROJECT_VERSION: 21
+targets:
+  GuitarLegend:
+    type: application
+    settings:
+      configs:
+        Release:
+          DEPLOYMENT_POSTPROCESSING: YES
+          STRIP_INSTALLED_PRODUCT: YES
+          STRIP_STYLE: all
+      base:
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: NO
+        ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS: NO
+        INFOPLIST_FILE: iOS/Info.plist
+    platform: iOS
+    sources:
+      - Source
+      - path: Art
+        type: folder
+        buildPhase: resources
+      - path: Packs
+        type: folder
+        buildPhase: resources
+schemes:
+  GuitarLegend:
+    build:
+      targets:
+        GuitarLegend: all

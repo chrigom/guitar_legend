@@ -1,0 +1,13 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.ipa
+*.mobileprovision
+*.p12
+*.key
+.env*
+*.zip
+Packs/*
+!Packs/.gitkeep
